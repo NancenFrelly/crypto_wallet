@@ -2,3 +2,5 @@
 counter = 0  # Initial counter
 
 def batch_transactions(txs): return txs  # Batch processing
+
+contract_address = "0x..."  # Sample contract address
