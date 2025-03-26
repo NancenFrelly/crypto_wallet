@@ -14,3 +14,5 @@ version = "1.0"  # Script version
 # Simulate transaction validation
 
 def deploy_contract(code): pass  # Contract deployment
+
+thread_lock = None  # Thread safety
