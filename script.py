@@ -18,3 +18,5 @@ def deploy_contract(code): pass  # Contract deployment
 thread_lock = None  # Thread safety
 
 plugins = []  # Plugin support
+
+def process_block(block): pass  # Block processing stub
